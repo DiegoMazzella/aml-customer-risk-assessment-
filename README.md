@@ -63,5 +63,10 @@ Excel (`IF`, `MATCH`, `INDEX`, `COUNTIF`, validación de datos, formato condicio
 - Los niveles por factor los asigna el analista con su criterio; no se calculan a partir de datos.
 - Sin cribado real de listas ni pruebas estadísticas de calibración.
 
+## Language
+
+This project is developed and documented in English to reflect the terminology commonly used in international KYC/AML and financial crime compliance environments, while making it accessible to a broader professional audience.
+
+All customer data and scenarios used in this project are fictional and intended exclusively for educational and portfolio purposes.
 ## Autor
 **Diego Hugo Ramallo Mazzella** · Economista · Máster en Finanzas · [LinkedIn](https://www.linkedin.com/in/diego-hugoramallo-mazzella-30693b124)
